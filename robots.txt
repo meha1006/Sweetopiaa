@@ -1,0 +1,14 @@
+
+# Sweetopia - Robots.txt
+
+User-agent: *
+Allow: /
+
+# Allow important website files
+Allow: /index.html
+Allow: /style.css
+Allow: /script.js
+Allow: /products.json
+
+# Sitemap location
+Sitemap: https://positive-eagerness-production-10501028.up.railway.app/sitemap.xml
