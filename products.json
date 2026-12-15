@@ -1,0 +1,79 @@
+{
+  "shopName": "Sweetopia",
+  "tagline": "Every Bite is a Little Happiness!",
+  "currency": "INR",
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Chocolate",
+      "price": 149,
+      "category": "Chocolates"
+    },
+    {
+      "id": 2,
+      "name": "Gummy Bears",
+      "price": 99,
+      "category": "Gummies"
+    },
+    {
+      "id": 3,
+      "name": "Rainbow Lollipop",
+      "price": 79,
+      "category": "Lollipops"
+    },
+    {
+      "id": 4,
+      "name": "Sweet Candy Box",
+      "price": 199,
+      "category": "Candies"
+    },
+    {
+      "id": 5,
+      "name": "Marshmallow Pops",
+      "price": 129,
+      "category": "Candies"
+    },
+    {
+      "id": 6,
+      "name": "Choco Cookies",
+      "price": 119,
+      "category": "Chocolates"
+    },
+    {
+      "id": 7,
+      "name": "Strawberry Candy",
+      "price": 89,
+      "category": "Candies"
+    },
+    {
+      "id": 8,
+      "name": "Mini Cupcakes",
+      "price": 179,
+      "category": "Desserts"
+    },
+    {
+      "id": 9,
+      "name": "Chocolate Donuts",
+      "price": 149,
+      "category": "Desserts"
+    },
+    {
+      "id": 10,
+      "name": "Jelly Beans",
+      "price": 69,
+      "category": "Candies"
+    },
+    {
+      "id": 11,
+      "name": "Chocolate Cake Bites",
+      "price": 159,
+      "category": "Chocolates"
+    },
+    {
+      "id": 12,
+      "name": "Rainbow Candy Mix",
+      "price": 229,
+      "category": "Candies"
+    }
+  ]
+}

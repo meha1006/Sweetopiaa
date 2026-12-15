@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweetopia | Online Candy Shop - Sweeten Your Day</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Shop delicious chocolates, gummy bears, lollipops, marshmallows and colourful candies online at Sweetopia. Discover your favourite sweet treats!">
+
+    <meta name="keywords"
+        content="online candy shop, buy candies online, chocolates, gummy bears, lollipops, sweet treats, Sweetopia">
+
+    <meta name="author" content="Sweetopia">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#fff0f6">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sweetopia">
+    <meta property="og:title" content="Sweetopia - A World of Sweetness">
+    <meta property="og:description"
+        content="Life is sweeter with Sweetopia! Discover delicious chocolates, colourful candies and delightful sweet treats.">
+    <meta property="og:image"
+        content="https://example.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt"
+        content="Sweetopia colourful candy collection">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sweetopia - A World of Sweetness">
+    <meta name="twitter:description"
+        content="Discover chocolates, gummy bears and colourful candies at Sweetopia!">
+    <meta name="twitter:image"
+        content="https://example.com/og-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        🍬 Free Shipping on Orders Above ₹999! 💗
+    </div>
+
+    <!-- Header -->
+    <header>
+
+        <a href="#home" class="logo">🍭 Sweetopia</a>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#order">Order Now</a>
+        </nav>
+
+        <div class="header-right">
+
+            <button class="cart" onclick="showCart()">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </button>
+
+            <button class="menu" onclick="toggleMenu()">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="tag">
+                    Welcome to Sweetopia ♡
+                </span>
+
+                <h1>
+                    Life is Sweeter with
+                    <span>Sweetopia!</span>
+                </h1>
+
+                <p>
+                    Discover a world of delicious chocolates,
+                    colourful candies and yummy sweet treats.
+                    Happiness starts with a little sweetness!
+                </p>
+
+                <a href="#products" class="btn">
+                    Shop Now →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=900"
+                    alt="Colourful candy collection">
+
+            </div>
+
+        </section>
+
+
+        <!-- Categories -->
+        <section class="categories" id="categories">
+
+            <h2>Explore Categories 🍬</h2>
+
+            <div class="category-grid">
+
+                <div class="category">
+                    🍫
+                    <h3>Chocolates</h3>
+                </div>
+
+                <div class="category">
+                    🐻
+                    <h3>Gummies</h3>
+                </div>
+
+                <div class="category">
+                    🍭
+                    <h3>Lollipops</h3>
+                </div>
+
+                <div class="category">
+                    🍬
+                    <h3>Candies</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Products -->
+        <section class="products" id="products">
+
+            <h2>Our Sweet Collection 🍭</h2>
+
+            <p class="subtitle">
+                Handpicked treats just for you ♡
+            </p>
+
+            <!-- Search -->
+            <input
+                type="search"
+                id="search"
+                placeholder="Search your favourite candy..."
+                aria-label="Search candy products">
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="productGrid">
+
+                <article class="product-card">
+                    <div class="product-emoji">🍫</div>
+                    <h3>Premium Chocolate</h3>
+                    <p>Rich and creamy chocolate delight.</p>
+                    <h4>₹149</h4>
+                    <button onclick="addToCart('Premium Chocolate',149)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🐻</div>
+                    <h3>Gummy Bears</h3>
+                    <p>Colourful and fruity gummy treats.</p>
+                    <h4>₹99</h4>
+                    <button onclick="addToCart('Gummy Bears',99)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍭</div>
+                    <h3>Rainbow Lollipop</h3>
+                    <p>Sweet and colourful lollipop.</p>
+                    <h4>₹79</h4>
+                    <button onclick="addToCart('Rainbow Lollipop',79)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍬</div>
+                    <h3>Sweet Candy Box</h3>
+                    <p>A box full of little happiness.</p>
+                    <h4>₹199</h4>
+                    <button onclick="addToCart('Sweet Candy Box',199)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍡</div>
+                    <h3>Marshmallow Pops</h3>
+                    <p>Soft and fluffy sweet treats.</p>
+                    <h4>₹129</h4>
+                    <button onclick="addToCart('Marshmallow Pops',129)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍪</div>
+                    <h3>Choco Cookies</h3>
+                    <p>Crunchy chocolate cookies.</p>
+                    <h4>₹119</h4>
+                    <button onclick="addToCart('Choco Cookies',119)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍓</div>
+                    <h3>Strawberry Candy</h3>
+                    <p>Sweet strawberry flavoured candy.</p>
+                    <h4>₹89</h4>
+                    <button onclick="addToCart('Strawberry Candy',89)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🧁</div>
+                    <h3>Mini Cupcakes</h3>
+                    <p>Delicious mini sweet treats.</p>
+                    <h4>₹179</h4>
+                    <button onclick="addToCart('Mini Cupcakes',179)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍩</div>
+                    <h3>Chocolate Donuts</h3>
+                    <p>Chocolate glazed donuts.</p>
+                    <h4>₹149</h4>
+                    <button onclick="addToCart('Chocolate Donuts',149)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍡</div>
+                    <h3>Jelly Beans</h3>
+                    <p>Colourful fruity jelly beans.</p>
+                    <h4>₹69</h4>
+                    <button onclick="addToCart('Jelly Beans',69)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🍰</div>
+                    <h3>Chocolate Cake Bites</h3>
+                    <p>Little bites of happiness.</p>
+                    <h4>₹159</h4>
+                    <button onclick="addToCart('Chocolate Cake Bites',159)">
+                        Add to Cart
+                    </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-emoji">🌈</div>
+                    <h3>Rainbow Candy Mix</h3>
+                    <p>A colourful candy assortment.</p>
+                    <h4>₹229</h4>
+                    <button onclick="addToCart('Rainbow Candy Mix',229)">
+                        Add to Cart
+                    </button>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Order Section -->
+        <section class="order-section" id="order">
+
+            <h2>Complete Your Order 💗</h2>
+
+            <p class="subtitle">
+                Your sweet treats are waiting!
+            </p>
+
+            <div class="order-container">
+
+                <!-- Customer Details -->
+                <div class="order-details">
+
+                    <h3>Delivery Information</h3>
+
+                    <form id="orderForm">
+
+                        <label for="customerName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="Enter your name"
+                            required>
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter 10 digit phone number"
+                            pattern="[0-9]{10}"
+                            required>
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required>
+
+                        <label for="address">
+                            Delivery Address
+                        </label>
+
+                        <textarea
+                            id="address"
+                            placeholder="Enter your full delivery address"
+                            required></textarea>
+
+                        <label for="payment">
+                            Payment Method
+                        </label>
+
+                        <select id="payment" required>
+
+                            <option value="">
+                                Select Payment Method
+                            </option>
+
+                            <option value="Cash on Delivery">
+                                Cash on Delivery
+                            </option>
+
+                            <option value="UPI (Demo)">
+                                UPI (Demo)
+                            </option>
+
+                        </select>
+
+                        <button type="submit" class="place-order">
+                            Place My Order 💗
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- Cart Summary -->
+                <div class="order-summary">
+
+                    <h3>Your Shopping Cart 🛒</h3>
+
+                    <div id="orderItems">
+                        Your cart is empty.
+                    </div>
+
+                    <h3 id="orderTotal">
+                        Total: ₹0
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- Order Confirmation -->
+            <div id="orderMessage"></div>
+
+        </section>
+
+
+        <!-- About -->
+        <section class="about" id="about">
+
+            <h2>About Sweetopia 💗</h2>
+
+            <p>
+                At Sweetopia, we believe every moment deserves
+                a little sweetness. Explore our delightful
+                collection of chocolates, candies and treats
+                to make every day special!
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>🍭 Sweetopia</h2>
+
+        <p>Sweet Moments, Sweeter Life.</p>
+
+        <p>
+            © 2026 Sweetopia. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
